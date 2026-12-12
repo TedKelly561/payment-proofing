@@ -4,6 +4,8 @@ Every contractor bank transfer is matched to the jobs it paid (exact amount, rig
 
 **Try it:** https://tedkelly.dev/projects/payment-proofing/
 
+**Want it running in your business?** The [M4 n8n template pack ($59)](https://tedkelly.gumroad.com/l/ikmyg) is the ready-to-run version: every setting in one Config node, alerts by email, a step-by-step setup guide for n8n Cloud or self-hosted, the Google Sheet layout, sample data, a shadow-mode test checklist and 30 days of email help. All four packs are [$149 as a bundle](https://tedkelly.gumroad.com/l/gggkd). The code here stays free under the MIT license.
+
 ![Demo: clean bank transfers are proven and their pay-run rows turn paid, then a transfer $40.00 short and a transfer sent twice go to Needs a person](docs/demo.gif)
 
 ## The problem
